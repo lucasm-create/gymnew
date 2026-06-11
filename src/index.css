@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Syne:wght@700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Syne", sans-serif;
+  
+  --color-brand-cyan: #00dbe7;
+  --color-brand-violet: #7000ff;
+  --color-brand-dark: #0a0a0c;
+  --color-brand-surface: #131315;
+  --color-on-surface: #ffffff;
+  --color-on-surface-variant: #a1a1aa;
+}
+
+/* Custom Utilities mimicking high-end sports lab gear */
+.glass-panel {
+  background: rgba(19, 19, 21, 0.45);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 25px rgba(0, 219, 231, 0.35);
+}
+
+.glow-violet {
+  box-shadow: 0 0 25px rgba(112, 0, 255, 0.35);
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.18;
+  z-index: 0;
+  pointer-events: none;
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.25; }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 8s infinite ease-in-out;
+}
+

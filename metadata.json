@@ -1,0 +1,6 @@
+{
+  "name": "APEX Performance Luxe",
+  "description": "High-fidelity digital experience for data-driven elite athletic optimization, biometric tracking, and engineered recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
